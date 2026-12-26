@@ -13,8 +13,8 @@
   <title>GigaGames</title>
   
 <script type="module">
-import init, * as bindings from './gigasaver-a8ace951021a756c.js';
-const wasm = await init({ module_or_path: './gigasaver-94fde4c13a00ffc8_bg.wasm' });
+import init, * as bindings from './gigasaver-9fe2d63f30e69a2e.js';
+const wasm = await init({ module_or_path: './gigasaver-474e50725bf21500_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -44,7 +44,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       color: #aab0c4; font: 20px system-ui, sans-serif; pointer-events: none; }
     body:has(canvas) #ucitavanje { display: none; }
   </style>
-<link rel="modulepreload" href="./gigasaver-a8ace951021a756c.js" crossorigin="anonymous" integrity="sha384-txFDNiyNJ0h0ewSiNlv2UMIVIvFCSpcqlB3qy+NHohXUzRSDuATjY3oxqUOaYdxy"><link rel="preload" href="./gigasaver-94fde4c13a00ffc8_bg.wasm" crossorigin="anonymous" integrity="sha384-44jl8aKs+3dPzTESx1yrZVi2wYKI2OgnQngBfBTPAkKe67PPen2Sv/Jv1OUPUJME" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./gigasaver-9fe2d63f30e69a2e.js" crossorigin="anonymous" integrity="sha384-GWp2PrUGWNNZQzVn2iLDMUVlhH3oI2P5G6fVwoByvRnUov7Eb+McyGzDLA/Xs+QA"><link rel="preload" href="./gigasaver-474e50725bf21500_bg.wasm" crossorigin="anonymous" integrity="sha384-T+55WUL4CokSHRqyM3oLsXTcc8H7+Uxh8GS31Ah6XBS6DHsjhxJnU5Y24A/pzfKL" as="fetch" type="application/wasm"></head>
 <body>
   <div id="ucitavanje">GigaGames se učitava…</div>
   <div id="safe"></div>
